@@ -1,5 +1,5 @@
 import './App.css'
-import { About } from './page/About';
+import { About } from './page/About/About';
 
 function App() {
   return (

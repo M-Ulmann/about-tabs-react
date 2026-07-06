@@ -1,0 +1,24 @@
+:root{
+  /* link styling */
+  --link-size-l: clamp(1.5rem, 5vw, 1.75rem);
+
+  /* title sizes and colors */
+  --title-clr: rgb(20, 0, 68);
+  --title-size-xl: clamp(3rem, 4vw, 4rem);
+  --title-size-s: clamp(1rem, 3vw, 1.2rem);
+
+  /*basic text colors and sizes */
+
+  --text-clr: rgb(104, 104, 104);
+  --text-size: clamp(1rem, 3vw, 1.2rem);
+
+  /* about buttons styling */
+
+  --about-btn-clr: black;
+  --about-btn-back-clr: rgba(160, 160, 160, 0.329);
+  --about-btn-text-size: clamp(1rem, 4vw, 1.5rem);
+
+  --about-btn-clr-hover: blue;
+  --about-btn-back-clr-hover: rgba(151, 222, 255, 0.349);
+  --about-btn-back-clr-selected: white;
+}

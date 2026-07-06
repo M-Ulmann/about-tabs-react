@@ -1,0 +1,25 @@
+.navbar{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+
+  gap: 50px;
+
+  background-color: rgb(211, 211, 211);
+
+  width: 100%;
+
+  padding: 20px 0;
+  margin-bottom: 20px;
+}
+
+.about-link,
+.nothing-link{
+  font-size: var(--link-size-l);
+}
+
+.about-link:hover,
+.nothing-link:hover{
+  transform:translateY(-3px);
+}
