@@ -88,9 +88,9 @@
   cursor: pointer;
 }
 
-.history-button:hover,
-.vision-button:hover,
-.goals-button:hover{
+.history-button:not(.selected-button):hover,
+.vision-button:not(.selected-button):hover,
+.goals-button:not(.selected-button):hover{
   color: var(--about-btn-clr-hover);
   background-color: var(--about-btn-back-clr-hover);
 }
@@ -101,6 +101,11 @@
 
 .goals-button{
   border-top-right-radius: 15px;
+}
+
+.selected-button{
+  background-color: white;
+  color: black;
 }
 
 .info-title{

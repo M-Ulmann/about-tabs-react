@@ -17,15 +17,18 @@ export function AboutSection() {
 
         <div className='about-buttons-container'>
 
-          <button onClick={() => {setNumSection(0)}} className='history-button'>
+          <button onClick={() => {setNumSection(0)}} className={`history-button 
+            ${numSection === 0 ? 'selected-button' : ''}`}>
             History
           </button>
 
-          <button onClick={() => {setNumSection(1)}} className='vision-button'>
+          <button onClick={() => {setNumSection(1)}} className={`vision-button
+            ${numSection === 1 ? 'selected-button' : ''}`}>
             Vision
           </button>
 
-          <button onClick={() => {setNumSection(2)}} className='goals-button'>
+          <button onClick={() => {setNumSection(2)}} className={`goals-button
+            ${numSection === 2 ? 'selected-button' : ''}`}>
             Goals
           </button>
 
