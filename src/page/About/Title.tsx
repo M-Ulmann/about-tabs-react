@@ -1,13 +1,23 @@
 import './Title.css'
 
-export function Title(){
+interface Props{
+  setIsNavbar: React.Dispatch<React.SetStateAction<boolean>>;
+  isNavbar: boolean;
+}
+
+export function Title({setIsNavbar, isNavbar} : Props){
+  
+  function NavbarVisibility(){
+    setIsNavbar(!isNavbar);
+  }
+
   return(
     <>
       <div className='page-title-container'>
 
         <h1 className='page-title'>about</h1>
 
-        <button className='navbar-button'>
+        <button onClick={NavbarVisibility} className='navbar-button'>
           <img src="https://cdn-icons-png.flaticon.com/512/9918/9918636.png" alt="hamburger-img" />
         </button>
 

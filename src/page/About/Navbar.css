@@ -23,3 +23,7 @@
 .nothing-link:hover{
   transform:translateY(-3px);
 }
+
+.is-hidden{
+  display: none;
+}
