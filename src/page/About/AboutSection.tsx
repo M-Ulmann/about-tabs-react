@@ -1,26 +1,31 @@
 import './AboutSection.css'
+import { info } from '../../assets/content';
+import { useState } from 'react';
 
 export function AboutSection() {
+
+  const [numSection, setNumSection] = useState(0);
+
   return (
     <section className='about-section'>
 
       <div className='img-container'>
-        <img src="https://images7.alphacoders.com/529/thumb-1920-529285.jpg" alt="about-images" />
+        <img src={info[numSection].image} alt="about-images" />
       </div>
 
       <div className='about-right-container'>
 
         <div className='about-buttons-container'>
 
-          <button className='history-button'>
+          <button onClick={() => {setNumSection(0)}} className='history-button'>
             History
           </button>
 
-          <button className='vision-button'>
+          <button onClick={() => {setNumSection(1)}} className='vision-button'>
             Vision
           </button>
 
-          <button className='goals-button'>
+          <button onClick={() => {setNumSection(2)}} className='goals-button'>
             Goals
           </button>
 
@@ -28,10 +33,10 @@ export function AboutSection() {
 
         <div className='info-container'>
 
-          <h2 className='info-title'>History</h2>
+          <h2 className='info-title'>{info[numSection].title}</h2>
 
           <p className='info'>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius aperiam, consequuntur ducimus labore voluptas eos provident voluptate perferendis explicabo quis excepturi corporis tempore id architecto repellat, quibusdam nulla deleniti nihil. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptate eum expedita mollitia similique, veritatis veniam quos facilis tenetur ullam at quia corrupti autem, doloremque sint libero! Corporis vel debitis cupiditate.
+            {info[numSection].description}
           </p>
 
         </div>
