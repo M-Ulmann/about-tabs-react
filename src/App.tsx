@@ -7,7 +7,7 @@ function App() {
   return (
     <BrowserRouter>
       <Routes>
-        <Route path='/' element={<About />} />
+        <Route path='/about-tabs/' element={<About />} />
         <Route path='/nothing' element={<NothingHere />} />
       </Routes>
     </BrowserRouter>
