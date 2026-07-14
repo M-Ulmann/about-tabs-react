@@ -118,4 +118,11 @@
 
 .info{
   color: var(--text-clr);
+  margin-bottom: 20px;
+}
+
+.ingredient{
+  font-size: var(--title-size-s);
+  letter-spacing: 2px;
+  list-style-position: inside;
 }

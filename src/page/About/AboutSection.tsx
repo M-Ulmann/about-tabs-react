@@ -42,6 +42,21 @@ export function AboutSection() {
             {info[numSection].description}
           </p>
 
+          {numSection === 1 
+          
+          ? <ul>
+              {info.map((item) => {
+                return item.more.map((ingradience) => {
+                  return <li className='ingredient'>
+                    {ingradience}
+                  </li>
+                })
+              })}
+            </ul>
+            
+          : ''}
+          
+
         </div>
 
       </div>
