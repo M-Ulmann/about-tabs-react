@@ -1,4 +1,5 @@
 import './Navbar.css'
+import { Link } from 'react-router-dom';
 
 interface Props{
   isNavbar: boolean;
@@ -8,8 +9,8 @@ export function Navbar({isNavbar} : Props){
 
   return(
     <nav className={`navbar ${isNavbar ? 'is-hidden' : ''}`}>
-      <a className='about-link' href="Nothing.tsx">About</a>
-      <a className='nothing-link' href="">NothingHere</a>
+      <Link className='about-link' to="/">About</Link>
+      <Link className='nothing-link' to="/nothing">NothingHere</Link>
     </nav>
   );
 }
