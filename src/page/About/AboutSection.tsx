@@ -46,9 +46,9 @@ export function AboutSection() {
           
           ? <ul>
               {info.map((item) => {
-                return item.more.map((ingradience) => {
-                  return <li className='ingredient'>
-                    {ingradience}
+                return item.more.map((ingredient, index) => {
+                  return <li key={index} className='ingredient'>
+                    {ingredient}
                   </li>
                 })
               })}

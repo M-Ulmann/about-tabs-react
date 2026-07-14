@@ -10,7 +10,7 @@ export function Navbar({isNavbar} : Props){
   return(
     <nav className={`navbar ${isNavbar ? 'is-hidden' : ''}`}>
       <Link className='about-link' to="/about-tabs/">About</Link>
-      <Link className='nothing-link' to="/nothing">NothingHere</Link>
+      <Link className='nothing-link' to="/nothing/">NothingHere</Link>
     </nav>
   );
 }
